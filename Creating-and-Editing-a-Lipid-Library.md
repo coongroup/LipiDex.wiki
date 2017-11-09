@@ -6,21 +6,21 @@ Library Generator creates new in-silico MS/MS libraries based on user-supplied i
 
 ## Contents
 
-- [Creating a Library](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-library)
+- [Creating a Library](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-library)
 
-- [Creating a New Lipid Class](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-lipid-class)
+- [Creating a New Lipid Class](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-lipid-class)
 
-- [Creating a New Adduct](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-adduct)
+- [Creating a New Adduct](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-adduct)
 
-- [Creating a New Fatty Acid](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-fatty-acid)
+- [Creating a New Fatty Acid](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-fatty-acid)
 
-- [Creating a New Fragmentation Template](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-fragmentation-template)
+- [Creating a New Fragmentation Template](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library#creating-a-new-fragmentation-template)
 
-- [Editing a Fragmentation Rule](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#editing-a-fragmentation-rule)
+- [Editing a Fragmentation Rule](https://github.com/coongroup/LipiDex/Creating-and-Editing-a-Lipid-Library#editing-a-fragmentation-rule)
 
-- [Deleting a Fragmentation Rule](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#deleting-a-fragmentation-rule)
+- [Deleting a Fragmentation Rule](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library#deleting-a-fragmentation-rule)
 
-- [Generating an in-silico Library .msp File](https://github.com/phutch89/test/wiki/Creating-and-Editing-a-Lipid-Library#generating-an-in-silico-library-msp-file)
+- [Generating an in-silico Library .msp File](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library#generating-an-in-silico-library-msp-file)
 
 ## Instructions
 
