@@ -68,7 +68,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![unaligned_workflkow](https://uwmadison.box.com/shared/static/c2g7a66fo9w03r1d8rb94sp0zpg30wn7.png)
+![unaligned_workflkow](https://uwmadison.box.com/shared/static/5tlnfcup87m3x13bsw1ztlvxlhswefzw.png)
 
 ---
 
