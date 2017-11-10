@@ -81,3 +81,41 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 ---
 
 ### Exporting Feature Tables
+
+- From the job queue, select the aligned experiment and click "Open Results"
+
+---
+
+!open_from_queue.gif](https://uwmadison.box.com/shared/static/pv83y8aqncin84hefueg5nwilwpunnhz.gif)
+
+---
+
+- Right click on the data matric and select "Export" and "Export to Excel..."
+
+---
+
+![open_export.gif](https://uwmadison.box.com/s/dblsy2gi9fae60qldnqdaewk7zazrv59)
+
+---
+
+- To ensure all the necessary peak data is imported into LipiDex, select the following options: Level 1:Compounds, Level 2:Compounds per File, Level 3:Features.
+
+- Select "Export" to generate the aligned .xlsx data table.
+
+---
+
+![export_aligned.gif](https://uwmadison.box.com/shared/static/fidsmdypf42w882cvb6inj1g1c8dalj3.gif)
+
+---
+
+- Follow the same steps to open the unaligned workflow export menu.
+
+- To ensure all the necessary peak data is imported into LipiDex, select the following options: Level 1:Features
+
+- Select "Export" to generate the aligned .xlsx data table.
+
+---
+
+![export_unaligned](https://uwmadison.box.com/shared/static/v0ixjr0fp81mye3dsp0qmvra2n2ukzzo.gif)
+
+---
