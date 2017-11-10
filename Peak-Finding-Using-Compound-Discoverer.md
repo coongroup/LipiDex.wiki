@@ -119,3 +119,5 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 ![export_unaligned](https://uwmadison.box.com/shared/static/dblsy2gi9fae60qldnqdaewk7zazrv59.gif)
 
 ---
+
+- Finally, save each .xlsx file as a comma separated value (CSV) sheet for use in Peak Finder.
