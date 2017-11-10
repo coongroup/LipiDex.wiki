@@ -12,7 +12,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![open_library](https://uwmadison.box.com/shared/static/x1j88ff70xktly1qp8a2homq9nawlecj.gif)
+![new_study.gif](https://uwmadison.box.com/shared/static/wtkdloj1hw4d6jqz0092vm1t0m7revjl.gif)
 
 ---
 
@@ -20,7 +20,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![open_library](https://uwmadison.box.com/shared/static/x1j88ff70xktly1qp8a2homq9nawlecj.gif)
+![study_name.gif](https://uwmadison.box.com/shared/static/1375dzn9op8qknxbfv0iddw5slmqdb3r.gif)
 
 ---
 
@@ -36,7 +36,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![open_library](https://uwmadison.box.com/shared/static/x1j88ff70xktly1qp8a2homq9nawlecj.gif)
+![add_files.gif](https://uwmadison.box.com/shared/static/yb99j8mrjt5rulv9ye4s34smfkzn70ma.gif)
 
 ---
 
@@ -48,23 +48,35 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![new lipid class](https://uwmadison.box.com/shared/static/b5gt74hfir7a71yd33x1y3xs0xrcnzh3.gif)
+![aligned_workflow](https://uwmadison.box.com/shared/static/c2g7a66fo9w03r1d8rb94sp0zpg30wn7.png)
 
 ---
 
 - Select "Run" and "Ignore" to start the data analysis process.
 
+---
+
+![submit_aligned.gif](https://uwmadison.box.com/shared/static/wqkhu6ku6apg87paxwfzwv2m1yxsz7ao.gif)
+
+---
+
 ### Creating the Unaligned Workflow
 
 - In the same study, create a new workflow.  Add and connect the correct workflow nodes to re-create the unaligned workflow seen below.
 
-      - To ensure correct merging of the unaligned and aligned datasets, use the same parameters as those used in the aligned workflow.
+     - To ensure correct merging of the unaligned and aligned datasets, use the same parameters as those used in the aligned workflow.
+
+---
+
+![unaligned_workflkow](https://uwmadison.box.com/shared/static/c2g7a66fo9w03r1d8rb94sp0zpg30wn7.png)
+
+---
 
 - Select "Run" to start the data analysis process.
 
 ---
 
-![new adduct](https://uwmadison.box.com/shared/static/yzjm5209a074iszsorkdhw3jdulyoj7o.gif)
+![submit_unaligned](https://uwmadison.box.com/shared/static/v518zkdmremwljomwqx8kmrumzryhd66.gif)
 
 ---
 
