@@ -6,6 +6,8 @@ To generate feature tables from MZMine 2 which are compatible with LipiDex, user
 
 Click [here](https://github.com/coongroup/LipiDex/blob/master/Example%20Data/MZmine2_Example_Parameters.pdf) for a full list of all parameters used below.
 
+For additional information and support for MZmine 2, please see the [MZmine 2 GitHub page](http://mzmine.github.io/).
+
 Note: If you use MZmine 2, please cite the following:
 
 ---
