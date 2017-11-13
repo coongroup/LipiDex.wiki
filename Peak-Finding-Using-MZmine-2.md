@@ -6,6 +6,9 @@ To generate feature tables from MZMine 2 which are compatible with LipiDex, user
 
 Click [here](https://github.com/coongroup/LipiDex/blob/master/Example%20Data/MZmine2_Example_Parameters.pdf) for a full list of all parameters used below.
 
+Note: If you use MZmine 2, please cite the following:
+
+Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič. "MZmine 2: modular framework for processing, visualizing, and analyzing mass spectrometry-based molecular profile data." BMC bioinformatics 11, no. 1 (2010): 395.
 
 ## Instructions
 
