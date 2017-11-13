@@ -12,9 +12,9 @@ Peak Finder requires .csv peak tables generated from either Compound Discoverer 
 
     - LipiDex supports peak tables from Compound Discoverer or MZmine 2 in .csv format.  Instructions for generating these peak tables can be found using the following links:
 
-    - [Peak Finding Using mzMine 2](https://github.com/phutch89/test/wiki/Peak-Finding-Using-mzMine-2)
+    - [Peak Finding Using mzMine 2](https://github.com/coongroup/LipiDex/wiki/Peak-Finding-Using-mzMine-2)
 
-    - [Peak Finding Using Compound Discoverer](https://github.com/phutch89/test/wiki/Peak-Finding-Using-Compound-Discoverer)
+    - [Peak Finding Using Compound Discoverer](https://github.com/coongroup/LipiDex/wiki/Peak-Finding-Using-Compound-Discoverer)
 
 - Upload Peak Tables
 
