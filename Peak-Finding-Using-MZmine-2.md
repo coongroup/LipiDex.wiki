@@ -8,7 +8,11 @@ Click [here](https://github.com/coongroup/LipiDex/blob/master/Example%20Data/MZm
 
 Note: If you use MZmine 2, please cite the following:
 
+---
+
 Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič. "MZmine 2: modular framework for processing, visualizing, and analyzing mass spectrometry-based molecular profile data." BMC bioinformatics 11, no. 1 (2010): 395.
+
+---
 
 ## Instructions
 
