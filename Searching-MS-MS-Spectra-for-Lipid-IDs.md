@@ -8,7 +8,7 @@ Spectrum Searcher accepts MS/MS files in either .mgf or .mzXML format and identi
 
 - Convert MS Files
 
-    - Files must be centroided and be either .mgf or .mzXML.  The majority of vendor-specific file formats can be converted to these file formats using Proteowizard
+    - Files must be centroided and be either .mgf or .mzXML.  The majority of vendor-specific file formats can be converted to these file formats using Proteowizard.  If original data was collected in profile mode, adding the Zero Samples Filter in MSConvert reduces the resulting centroided file size and greatly increases searching speed.
 
 ---
 
