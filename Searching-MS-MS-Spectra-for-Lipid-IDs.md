@@ -32,7 +32,7 @@ Spectrum Searcher accepts MS/MS files in either .mgf or .mzXML format and identi
 
     - The “MS2 Search Tolerance” field denotes the absolute mass tolerance used for spectral similarity scoring
 
-    - The “MS2 Search Tolerance” field denotes the maximum possible number of search results returned for each spectrum
+    - The “Max Search Results Returned” field denotes the maximum possible number of search results returned for each spectrum
 
     - The “MS2 Low Mass Cuttoff” field denotes the minimum m/z value in each ms/ms spectral which will be used for spectral similarity scoring.  This value is useful for removing low mass acetate or formate fragments which are ubiquitous and can skew spectral similarity scoring.
 
