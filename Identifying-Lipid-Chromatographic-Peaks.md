@@ -23,7 +23,7 @@ Peak Finder requires .csv peak tables generated from either Compound Discoverer 
     - For Compound Discover, the required peak tables are an aligned and an unaligned table.  For MzMine 2, a peak table for both positive and negative polarity are required.
 
 ---
-
+Loading Peak Tables for Compound Discoverer
 ![loading_sheets.gif](https://uwmadison.box.com/shared/static/ede6ab30ezdcqfjgxppdqqkqd2dpmj0a.gif)
 
 ---
