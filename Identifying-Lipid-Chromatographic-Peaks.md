@@ -28,6 +28,12 @@ Loading Peak Tables for Compound Discoverer
 
 ---
 
+---
+Loading Peak Tables for MZmine 2
+![loading_sheets.gif](https://uwmadison.box.com/shared/static/hq2iaxegv9yfhinw4478xb9c697qdx97.gif)
+
+---
+
 - Select MS/MS Result Files
 
     - Select the “Load Files” button
