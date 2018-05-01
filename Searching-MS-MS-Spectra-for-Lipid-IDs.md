@@ -4,6 +4,17 @@
 
 Spectrum Searcher accepts MS/MS files in either .mgf or .mzXML format and identifies lipid spectra in the files using a two-step searching algorithm.  Spectral searching results are generated as .csv files in the same directory as the MS/MS files and contain detailed information on each spectral match.  These .csv files are necessary for peak identification in Peak Finder
 
+
+If you use the embedded LipidBlast libraries, please cite the following publications:
+
+---
+Kind, T., Liu, K.-H., Lee, D.Y., DeFelice, B., Meissen, J.K., and Fiehn, O. (2013). LipidBlast in silico tandem mass spectrometry database for lipid identification. Nat. Methods 10, 755–758.
+
+Tsugawa, H., Ikeda, K., Tanaka, W., Senoo, Y., Arita, M., and Arita, M. (2017). Comprehensive identification of sphingolipid species by in silico retention time and tandem mass spectral library. J. Cheminform. 9, 1–12.
+
+---
+
+
 ## Instructions
 
 - Convert MS Files
