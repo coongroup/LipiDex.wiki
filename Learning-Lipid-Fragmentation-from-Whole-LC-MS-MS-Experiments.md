@@ -6,9 +6,9 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ## Contents
 
-- [Analyzing LC-MS/MS Analysis of Whole Lipid Extracts](https://github.com/coongroup/LipiDex/wiki/analyzing-lc-msms-analyses-of-whole-lipid-extracts)
+- [Analyzing LC-MS/MS Analysis of Whole Lipid Extracts](https://github.com/coongroup/LipiDex/wiki/Learning-Lipid-Fragmentation-from-Whole-LC-MS-MS-Experiments#analyzing-lc-msms-analyses-of-whole-lipid-extracts)
 
-- [Analyzing LC-MS/MS Analysis of Lipid Reference Standard Mixes](https://github.com/coongroup/LipiDex/wiki/analyzing-lc-msms-analyses-of-lipid-reference-standard-mixes)
+- [Analyzing LC-MS/MS Analysis of Lipid Reference Standard Mixes](https://github.com/coongroup/LipiDex/wiki/Learning-Lipid-Fragmentation-from-Whole-LC-MS-MS-Experiments#analyzing-lc-msms-analyses-of-lipid-reference-standard-mixes)
 
 ## Instructions
 
