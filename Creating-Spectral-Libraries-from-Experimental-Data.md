@@ -49,7 +49,7 @@ Library Forge accepts MS/MS files in the .mgf format and lipid identifications g
 ---
 
 
-   * Paste the MS/MS spectra for each lipid into the Library Forge window.  MS/MS spectra can either be pasted in as a tab-separated table of m/z values and intensities or pasted directly from Xcalibur Qual Browser.
+   ** Paste the MS/MS spectra for each lipid into the Library Forge window.  MS/MS spectra can either be pasted in as a tab-separated table of m/z values and intensities or pasted directly from Xcalibur Qual Browser.
 
 
 ---
