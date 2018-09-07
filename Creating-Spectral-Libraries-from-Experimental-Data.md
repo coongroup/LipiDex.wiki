@@ -2,7 +2,7 @@
 
 ## Overview
 
-Library Forge individual pairs of MS/MS spectra from a specific lipid class/adduct combination to learn lipid fragmentation and generate _in silico_ spectra with minimal user input.  Learned lipid fragmentation templates are seamlessly added to new spectral libraries which can be curated in Library Generator.
+Library Forge accepts individual pairs of MS/MS spectra from a specific lipid class/adduct combination to learn lipid fragmentation and generate _in silico_ spectra with minimal user input.  Learned lipid fragmentation templates are seamlessly added to new spectral libraries which can be curated in Library Generator.
 
 ## Instructions
 
