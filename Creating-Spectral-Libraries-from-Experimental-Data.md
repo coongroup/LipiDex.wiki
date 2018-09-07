@@ -48,7 +48,9 @@ Library Forge accepts MS/MS files in the .mgf format and lipid identifications g
 
 ---
 
+
     - Paste the MS/MS spectra for each lipid into the Library Forge window.  MS/MS spectra can either be pasted in as a tab-separated table of m/z values and intensities or pasted directly from Xcalibur Qual Browser.
+
 
 ---
 
@@ -56,7 +58,9 @@ Library Forge accepts MS/MS files in the .mgf format and lipid identifications g
 
 ---
 
+
     - Once the MS/MS spectra have been pasted into the correct tables, select "Analyze" to learn the lipid fragmentation patterns from the spectra.
+
 
 ---
 
@@ -64,9 +68,11 @@ Library Forge accepts MS/MS files in the .mgf format and lipid identifications g
 
 ---
 
+
     - For each lipid spectrum, the experimental fragments are rendered in gray and the matched in-silico fragments are rendered in the color corresponding to their fragment type.
 
     - To save the learned fragmentation template to the spectral library selected earlier, click "Save to Library".
+
 
 ---
 
