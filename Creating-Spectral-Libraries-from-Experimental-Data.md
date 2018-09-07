@@ -30,7 +30,7 @@ Library Forge individual pairs of MS/MS spectra from a specific lipid class/addu
 
 ---
 
-![sa_lipidclassinfo.gif](https://uwmadison.box.com/shared/static/q5qhbydkyj83qa87dilmp7xrry5yfjre.gif)
+![sa_lipidclassinfo.gif](https://uwmadison.box.com/shared/static/puxkcowbmgzfv5ecghpbedyd7ravalei.gif)
 
 ---
 
