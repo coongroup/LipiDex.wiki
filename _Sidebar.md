@@ -4,6 +4,10 @@ Tutorials
 
 - [Creating and Editing a Lipid Library](https://github.com/coongroup/LipiDex/wiki/Creating-and-Editing-a-Lipid-Library)
 
+- [Learning Lipid Fragmentation from Individual Spectra](https://github.com/coongroup/LipiDex/wiki/Learning-Lipid-Fragmentation-from-Individual-Spectra)
+
+- [Learning Lipid Fragmentation from Whole LC-M/MS Experiments](https://github.com/coongroup/LipiDex/wiki/Learning-Lipid-Fragmentation-from-Whole-LC-MS-MS-Experiments/_edit)
+
 - [Viewing Example Spectra from a Lipid Library](https://github.com/coongroup/LipiDex/wiki/Viewing-Example-Spectra-from-a-Lipid-Library)
 
 - [Identifying Lipids from MS/MS Spectra](https://github.com/coongroup/LipiDex/wiki/Searching-MS-MS-Spectra-for-Lipid-IDs)
