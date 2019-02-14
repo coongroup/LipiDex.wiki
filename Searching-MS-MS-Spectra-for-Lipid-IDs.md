@@ -23,7 +23,7 @@ Tsugawa, H., Ikeda, K., Tanaka, W., Senoo, Y., Arita, M., and Arita, M. (2017). 
 
 ---
 
-![conver_file.gif](https://uwmadison.box.com/shared/static/8jclp2to5cj56424kpm790ycanh4st5s.gif)
+![conver_file.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/converting_msms.gif)
 
 ---
 
@@ -55,6 +55,6 @@ Tsugawa, H., Ikeda, K., Tanaka, W., Senoo, Y., Arita, M., and Arita, M. (2017). 
 
 ---
 
-![searching_msms.gif](https://uwmadison.box.com/shared/static/kdxe6y7mjqrmx26i9m1xvh560qs5we2t.gif)
+![searching_msms.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/searching_msms.gif)
 
 ---
