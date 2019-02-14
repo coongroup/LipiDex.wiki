@@ -12,7 +12,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![new_study.gif](https://uwmadison.box.com/shared/static/wtkdloj1hw4d6jqz0092vm1t0m7revjl.gif)
+![new_study.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/new_study.gif)
 
 ---
 
@@ -20,7 +20,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![study_name.gif](https://uwmadison.box.com/shared/static/1375dzn9op8qknxbfv0iddw5slmqdb3r.gif)
+![study_name.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/study_name.gif)
 
 ---
 
@@ -36,7 +36,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![add_files.gif](https://uwmadison.box.com/shared/static/yb99j8mrjt5rulv9ye4s34smfkzn70ma.gif)
+![add_files.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/add_files.gif)
 
 ---
 
@@ -48,7 +48,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![aligned_workflow](https://uwmadison.box.com/shared/static/c2g7a66fo9w03r1d8rb94sp0zpg30wn7.png)
+![aligned_workflow](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/aligned_workflkow.png)
 
 ---
 
@@ -56,7 +56,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![submit_aligned.gif](https://uwmadison.box.com/shared/static/wqkhu6ku6apg87paxwfzwv2m1yxsz7ao.gif)
+![submit_aligned.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/submit_aligned.gif)
 
 ---
 
@@ -68,7 +68,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![unaligned_workflkow](https://uwmadison.box.com/shared/static/5tlnfcup87m3x13bsw1ztlvxlhswefzw.png)
+![unaligned_workflkow](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/unaligned_workflow.png)
 
 ---
 
@@ -76,7 +76,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![submit_unaligned](https://uwmadison.box.com/shared/static/v518zkdmremwljomwqx8kmrumzryhd66.gif)
+![submit_unaligned](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/submit_unaligned.gif)
 
 ---
 
@@ -86,7 +86,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![open_from_queue.gif](https://uwmadison.box.com/shared/static/pv83y8aqncin84hefueg5nwilwpunnhz.gif)
+![open_from_queue.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/open_aligned.gif)
 
 ---
 
@@ -94,7 +94,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![open_export.gif](https://uwmadison.box.com/shared/static/v0ixjr0fp81mye3dsp0qmvra2n2ukzzo.gif)
+![open_export.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/export_menu.gif)
 
 ---
 
@@ -104,7 +104,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![export_aligned.gif](https://uwmadison.box.com/shared/static/fidsmdypf42w882cvb6inj1g1c8dalj3.gif)
+![export_aligned.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/aligned_export.gif)
 
 ---
 
@@ -116,7 +116,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 ---
 
-![export_unaligned](https://uwmadison.box.com/shared/static/dblsy2gi9fae60qldnqdaewk7zazrv59.gif)
+![export_unaligned](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/export_unaligned.gif)
 
 ---
 
