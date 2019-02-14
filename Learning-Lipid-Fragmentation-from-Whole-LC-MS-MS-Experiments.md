@@ -18,7 +18,7 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ---
 
-![conver_file.gif](https://uwmadison.box.com/shared/static/8jclp2to5cj56424kpm790ycanh4st5s.gif)
+![conver_file.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/converting_msms.gif)
 
 ---
 
@@ -36,7 +36,7 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ---
 
-![choosing_lf.gif](https://uwmadison.box.com/shared/static/bt8nl5w3kpm0cawvgtxmk4nxf63rqph9.gif)
+![choosing_lf.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/choosing_lf.gif)
 
 ---
 
@@ -74,7 +74,7 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ---
 
-![running_lf.gif](https://uwmadison.box.com/shared/static/ns197kqalq9dvkzja32z5be03p0sd8v2.gif)
+![running_lf.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/running_lf.gif)
 
 ---
 
@@ -86,7 +86,7 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ---
 
-![browsing_results.gif](https://uwmadison.box.com/shared/static/vzarvasrettqk3bjcnf2iitmcks1kb9s.gif)
+![browsing_results.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/browsing_results.gif)
 
 ---
 
@@ -112,7 +112,7 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ---
 
-![adding_targets.gif](https://uwmadison.box.com/shared/static/l7mygm73cwxok2eufcgeva04lmfg8hso.gif)
+![adding_targets.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/adding_targets.gif)
 
 ---
 
@@ -122,7 +122,7 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ---
 
-![excel_template.png](https://uwmadison.box.com/shared/static/1znzcnkv8g2m2jtzfdd4fnh1j46hecdc.png)
+![excel_template.png](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/excel_template.png)
 
 ---
 
@@ -136,7 +136,7 @@ Library Forge accepts  MS/MS spectra in the .mgf format and putative identificat
 
 ---
 
-![loading_targets.gid](https://uwmadison.box.com/shared/static/a5fnva8dltrtvsq6nrz5cdvkdu5du96g.gif)
+![loading_targets.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/loading_targets.gif)
 
 ---
 
