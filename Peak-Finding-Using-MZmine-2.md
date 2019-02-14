@@ -26,7 +26,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![import_raw.gif](https://uwmadison.box.com/shared/static/g2q0jvkr1zb8e9clla94igig5m0bsb0h.gif)
+![load_files.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/load_files.gif)
 
 ---
 
@@ -37,7 +37,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 - Once all parameters are updated, select "OK" to extract mass traces from the raw files.
 ---
 
-![mass_detection.gif](https://uwmadison.box.com/shared/static/cwpnxb9qgydpc47ajkepagyrz9c7047d.gif)
+![mass_detection.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/mass_detection.gif)
 
 ---
 
@@ -47,7 +47,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![peak_detection.gif](https://uwmadison.box.com/shared/static/8xhehv9mtqwllj6tg53i9x1k98bqupl1.gif)
+![chromatogram_builder.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/chromatogram_builder.gif)
 
 ---
 
@@ -59,7 +59,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![chrom_deconvolution.gif](https://uwmadison.box.com/shared/static/69ilxgknnm4u9czfgr8hch6bqkmify1d.gif)
+![chrom_deconvolution.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/chrom_deconvolution.gif)
 
 ---
 
@@ -71,7 +71,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![merge_isotopes.gif](https://uwmadison.box.com/shared/static/ilp4zwgzjltsjrriqotdas4w853vuv80.gif)
+![isotope_grouper.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/isotope_grouper.gif)
 
 ---
 
@@ -82,7 +82,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![align_rt.gif](https://uwmadison.box.com/shared/static/rkyggpuomovxe8r585zfn3gkj3ptnij5.gif)
+![join_aligner.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/join_aligner.gif)
 
 ---
 
@@ -92,7 +92,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![fill_gaps.gif](https://uwmadison.box.com/shared/static/d0p8w7z43kexqv573qrorlj8i0m536s5.gif)
+![gap_filling.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/gap_filling.gif)
 
 ---
 
@@ -104,7 +104,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![filter_features.gif](https://uwmadison.box.com/shared/static/tujfxu3ul4ej1gxzyauazu6halp5ff1g.gif)
+![row_filtering.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/row_filtering.gif)
 
 ---
 
@@ -116,7 +116,7 @@ Pluskal, Tomáš, Sandra Castillo, Alejandro Villar-Briones, and Matej Orešič.
 
 ---
 
-![export.gif](https://uwmadison.box.com/shared/static/k9fgj1h8vgb6ojyadlsl2d1us8ksy9ba.gif)
+![exporting_results.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/exporting_results.gif)
 
 ---
 
