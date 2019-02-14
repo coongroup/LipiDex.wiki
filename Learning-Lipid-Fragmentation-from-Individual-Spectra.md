@@ -14,7 +14,7 @@ Library Forge accepts individual pairs of MS/MS spectra from a specific lipid cl
 
 ---
 
-![choosing_lf.gif](https://uwmadison.box.com/shared/static/bt8nl5w3kpm0cawvgtxmk4nxf63rqph9.gif)
+![choosing_lf.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/choosing_lf.gif)
 
 ---
 
@@ -30,7 +30,7 @@ Library Forge accepts individual pairs of MS/MS spectra from a specific lipid cl
 
 ---
 
-![sa_lipidclassinfo.gif](https://uwmadison.box.com/shared/static/puxkcowbmgzfv5ecghpbedyd7ravalei.gif)
+![sa_lipidclassinfo.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/sa_lipidclassinfo.gif)
 
 ---
 
@@ -41,7 +41,7 @@ Library Forge accepts individual pairs of MS/MS spectra from a specific lipid cl
 
 ---
 
-![copying_spectra.gif](https://uwmadison.box.com/shared/static/gvf7q66yhsfx117o9zdkefktzbwraihf.gif)
+![copying_spectra.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/copying_spectra.gif)
 
 ---
 
@@ -52,7 +52,7 @@ Library Forge accepts individual pairs of MS/MS spectra from a specific lipid cl
 
 ---
 
-![sa_pasting_spectra.gif](https://uwmadison.box.com/shared/static/du2sl3fsud6bdasgo7rmrdw2b3k6vltn.gif)
+![sa_pasting_spectra.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/sa_pasting_spectra.gif)
 
 ---
 
@@ -65,6 +65,6 @@ Library Forge accepts individual pairs of MS/MS spectra from a specific lipid cl
 
 ---
 
-![sa_saving_results.gif](https://uwmadison.box.com/shared/static/q5qhbydkyj83qa87dilmp7xrry5yfjre.gif)
+![sa_saving_results.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/sa_saving_results.gif)
 
 ---
