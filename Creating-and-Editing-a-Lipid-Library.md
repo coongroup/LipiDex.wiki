@@ -37,7 +37,7 @@ Library”
 
 ---
 
-![open_library](LipiDex/src/tutorial_gifs/open_lg.gif)
+![open_library](https://github.com/coongroup/LipiDex/src/tutorial_gifs/open_lg.gif)
 
 ---
 
