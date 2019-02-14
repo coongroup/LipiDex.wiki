@@ -61,7 +61,7 @@ Library”
 
 ---
 
-![new lipid class](https://uwmadison.box.com/shared/static/b5gt74hfir7a71yd33x1y3xs0xrcnzh3.gif)
+![new lipid class](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/new_lclass.gif)
 
 ---
 
@@ -81,7 +81,7 @@ Library”
 
 ---
 
-![new adduct](https://uwmadison.box.com/shared/static/yzjm5209a074iszsorkdhw3jdulyoj7o.gif)
+![new adduct](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/new_adduct.gif)
 
 ---
 
@@ -103,7 +103,7 @@ Library”
 
 ---
 
-![new_fatty_acid](https://uwmadison.box.com/shared/static/k8wrahp1ce59x12yyus96c3akj4pxcpi.gif)
+![new_fatty_acid](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/new_fa.gif)
 
 ---
 
@@ -127,7 +127,7 @@ Library”
 
 ---
 
-![new_frag.gif](https://uwmadison.box.com/shared/static/1ur0wli1ceskyzctoivfkvr9etfgnmtq.gif)
+![new_frag.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/new_frag.gif)
 
 ---
 
@@ -143,7 +143,7 @@ Library”
 
 ---
 
-![edit_frag.gif](https://uwmadison.box.com/shared/static/28uur7ri0y7e5jgrt73vet3cx18az7vs.gif)
+![edit_frag.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/edit_frag.gif)
 
 ---
 
@@ -155,7 +155,7 @@ Library”
 
 ---
 
-![delete_frag.gif](https://uwmadison.box.com/shared/static/lmde2fd3bbsh8qtixtzudr2sjvdu4zxc.gif)
+![delete_frag.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/delete_frag.gif)
 
 ---
 
@@ -175,6 +175,6 @@ Library”
 
 ---
 
-![generate_lib.gif](https://uwmadison.box.com/shared/static/8ihivb0c7wf7rt7vnxmbijdws7jy6mg9.gif)
+![generate_lib.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/generate_lib.gif)
 
 ---
