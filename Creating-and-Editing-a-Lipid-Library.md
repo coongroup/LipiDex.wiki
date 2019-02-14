@@ -37,7 +37,7 @@ Library”
 
 ---
 
-![open_library2](https://uwmadison.box.com/shared/static/x1j88ff70xktly1qp8a2homq9nawlecj.gif)
+![open_library](LipiDex/src/tutorial_gifs/open_lg.gif)
 
 ---
 
