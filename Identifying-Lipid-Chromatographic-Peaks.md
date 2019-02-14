@@ -24,13 +24,13 @@ Peak Finder requires .csv peak tables generated from either Compound Discoverer 
 
 ---
 Loading Peak Tables for Compound Discoverer
-![loading_sheets.gif](https://uwmadison.box.com/shared/static/ede6ab30ezdcqfjgxppdqqkqd2dpmj0a.gif)
+![uploading_sheet.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/uploading_sheet.gif)
 
 ---
 
 ---
 Loading Peak Tables for MZmine 2
-![loading_sheets.gif](https://uwmadison.box.com/shared/static/hq2iaxegv9yfhinw4478xb9c697qdx97.gif)
+![mzmine_peaktables.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/mzmine_peaktables.gif)
 
 ---
 
@@ -48,7 +48,7 @@ Loading Peak Tables for MZmine 2
 
 ---
 
-![loading_results.gif](https://uwmadison.box.com/shared/static/agtfg7h1xchrbojfr857otl5z8a6vpak.gif)
+![loading_results.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/uploading_results.gif)
 
 ---
 
@@ -78,7 +78,7 @@ Loading Peak Tables for MZmine 2
 
 ---
 
-![adding_adduct.gif](https://uwmadison.box.com/shared/static/raqgs4zgmq1qhw5lbdf4z2uif42q50ia.gif)
+![adding_adduct_filter.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/adding_adduct_filter.gif)
 
 ---
 
