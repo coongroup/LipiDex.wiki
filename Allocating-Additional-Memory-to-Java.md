@@ -12,7 +12,7 @@ Additional memory must be allocated to Java occasionally for larger datasets.  T
 
 ---
 
-![search_java.gif](https://uwmadison.box.com/shared/static/xcy5570vs2inzcbzk2h8fmx27twsdhd8.gif)
+![search_java.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/search_Java.gif)
 
 ---
 
@@ -22,7 +22,7 @@ Additional memory must be allocated to Java occasionally for larger datasets.  T
 
 ---
 
-![open_panel.gif](https://uwmadison.box.com/shared/static/w7obo6u0upt717w9xxeymdqb72fo9vwb.gif)
+![open_panel.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/open_CP.gif)
 
 ---
 
