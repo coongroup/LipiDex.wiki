@@ -20,6 +20,6 @@ Spectrum Generator allows users to view the in-silico spectral entries for a giv
 
 ---
 
-![example_spectra.gif](https://uwmadison.box.com/shared/static/cmroxhtic8910bwccw3x0xqktair1yho.gif)
+![example_spectra.gif](https://github.com/coongroup/LipiDex/raw/master/src/tutorial_gifs/example_spectra.gif)
 
 ---
