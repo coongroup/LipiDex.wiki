@@ -44,7 +44,7 @@ To generate feature tables from Compound Discoverer which are compatible with Li
 
 - In the "Workflow" tab, add and connect the correct workflow nodes to re-create the workflow seen below.  Click [here](https://github.com/coongroup/LipiDex/blob/master/Example%20Data/Compound_Discoverer_Example_Parameters.pdf) for an example set of parameters for each node.
 
-     - Note: Although optimized, the parameters represent a suitable starting point for lipid analysis for the QE HF and should be systematically optimized for users’ specific LC-MS/MS setup.
+     - Note: Although optimized, the parameters represent a suitable starting point for lipid analysis for the QE HF and should be systematically optimized for users’ specific LC-MS/MS setup.  Additionally, the choice of [M+TFA-H]-1 ions in the "Detect Unknown Compounds" and "Group Unknown Compounds" nodes overrides Compound Discoverer attempting to merge features from different polarities.  As Compound Discoverer often does this incorrectly, choosing an impossible adduct removes this possibility.  LipiDex does not use any molecular weight information from Compound Discoverer so this does not negatively affect the final results. 
 
 ---
 
